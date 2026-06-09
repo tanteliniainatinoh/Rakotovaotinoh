@@ -1,23 +1,8 @@
-<h1 align="center" style="animation: fadeIn 1.2s ease-out forwards;">
-  👋 Salut, je suis RAKOTOVAO Tanteliniaina Martinoh !
-</h1>
+<h1 align="center">👋 Salut, je suis RAKOTOVAO Tanteliniaina Martinoh !</h1>
 
-<p align="center" style="animation: fadeIn 1.5s ease-out forwards; font-size: 1.3em; font-weight: 600;">
-  Développeur Full Stack • Passionné par le web moderne et les solutions scalables
+<p align="center">
+  <strong>Développeur Full Stack</strong> • Passionné par le web moderne et les solutions scalables
 </p>
-
-<style>
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-</style>
 
 ---
 
